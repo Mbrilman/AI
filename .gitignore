@@ -39,3 +39,7 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+# Antigravity CLI / agent files
+.antigravitycli/
+
