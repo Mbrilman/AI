@@ -1,0 +1,41 @@
+# Credentials & sensitive data
+*.pfx
+*.cer
+*.key
+*.pem
+secrets.*
+.env
+.env.*
+credentials*
+*passwd*
+*secret*
+
+# Output files / logs / exports
+*.log
+*.csv
+*.xlsx
+*.xml
+*.txt
+!README.md
+!**/README.md
+!*.txt.template
+
+# Temp directories
+scripts/output/
+scripts/temp/
+temp/
+tmp/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Windows OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
